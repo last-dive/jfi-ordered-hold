@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this repository."
+title: "Code and formal proofs for: A periodic schedule maximizes the L2 gain of the holding error over admissible sampling grids and ordered deliveries"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Xiao
+  - family-names: Li
+    given-names: Jie
+  - family-names: Yang
+    given-names: Yachao
+  - family-names: Yang
+    given-names: Chengwei
+  - family-names: Wu
+    given-names: Xueyong
+  - family-names: Li
+    given-names: Juan
+  - family-names: Yang
+    given-names: Yu
+repository-code: "https://github.com/last-dive/jfi-ordered-hold"
+version: "1.0"
+date-released: "2026-12-05"

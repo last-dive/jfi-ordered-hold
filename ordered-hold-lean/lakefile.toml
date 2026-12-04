@@ -1,0 +1,13 @@
+name = "ordered_hold_named"
+version = "1.0.0"
+defaultTargets = ["Acceptance23"]
+weakLeanArgs = ["-j2"]
+leanOptions = { warningAsError = true }
+
+[[require]]
+name = "ordered_hold"
+path = "base"
+
+[[lean_lib]]
+name = "Acceptance23"
+globs = ["Named.+", "Acceptance23"]

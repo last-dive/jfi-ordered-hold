@@ -1,0 +1,11 @@
+{
+  "A": [[-2, -1], [2.8, 4]],
+  "B": [[1, 0], [0, 1]],
+  "K": [[-1, 0], [0, -4.6]],
+  "initial_state": [1, -1],
+  "initial_hold": [1, -1],
+  "source_period_ms": [600, 180],
+  "first_source_ms": [600, 180],
+  "packet_delay_ms": [75, 75],
+  "end_ms": 5400
+}

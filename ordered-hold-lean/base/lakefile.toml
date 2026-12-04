@@ -1,0 +1,17 @@
+name = "ordered_hold"
+version = "0.1.0"
+defaultTargets = ["PaperInterfaces"]
+weakLeanArgs = ["-j2"]
+leanOptions = { warningAsError = true }
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+# One package, one copy of JFI. The four namespace trees and every historical
+# acceptance client are build targets, including siblings not imported by Main.
+[[lean_lib]]
+name = "PaperInterfaces"
+globs = ["Probe", "JFI", "JFI.+", "Acceptance", "Phase2.+", "Acceptance180",
+         "WeightedAB.+", "Acceptance21", "Riccati.+", "Acceptance22", "PaperInterfaces"]
